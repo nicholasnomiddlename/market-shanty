@@ -1,0 +1,36 @@
+{
+  "name": "diangle",
+  "version": "1.0.0",
+  "description": "SOL arbitrage monitoring for delta-neutral meme coin trading",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "monitor": "tsx src/monitor.ts",
+    "monitor:cex": "tsx test-cex-monitor.ts",
+    "monitor:cex:continuous": "tsx run-cex-monitor.ts",
+    "test-connection": "tsx test-connection.ts"
+  },
+  "keywords": ["solana", "arbitrage", "trading", "monitoring"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@solana/web3.js": "^1.95.8",
+    "@jup-ag/api": "^6.0.28",
+    "@raydium-io/raydium-sdk-v2": "^0.1.82-alpha",
+    "ws": "^8.18.0",
+    "pino": "^9.5.0",
+    "pino-pretty": "^11.2.2",
+    "dotenv": "^16.4.5",
+    "bn.js": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "@types/ws": "^8.5.13",
+    "@types/bn.js": "^5.1.6",
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2"
+  }
+}
